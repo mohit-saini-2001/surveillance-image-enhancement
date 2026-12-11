@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Model weights & large outputs
+weights/
+*.pth
+*.pt
+*.onnx
+outputs/
+results/
+data/raw/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+# Core Computer Vision & Numerical Stack
+numpy>=1.24.0,<2.0.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+scipy>=1.11.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+tqdm>=4.66.0
+
+# Deep Learning & GAN Super-Resolution Engine
+torch>=2.0.0
+torchvision>=0.15.0
+basicsr>=1.4.2
+realesrgan>=0.3.0
